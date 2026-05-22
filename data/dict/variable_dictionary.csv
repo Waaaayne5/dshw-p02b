@@ -1,0 +1,14 @@
+﻿source_file,raw_variable,clean_variable,definition,unit,note
+资产负债表,FS_Combas-A002000000 / FS_Combas-A001000000,Lev,总负债率,小数,总负债 / 总资产
+资产负债表,FS_Combas-A002100000 / FS_Combas-A001000000,SL,流动负债率,小数,流动负债 / 总资产
+资产负债表,FS_Combas-A002200000 / FS_Combas-A001000000,LL,长期负债率,小数,非流动负债 / 总资产
+资产负债表,FS_Combas-A002100000 / FS_Combas-A002000000,SDR,短债比率,小数,流动负债 / 总负债
+资产负债表,FS_Combas-A001101000 / FS_Combas-A001000000,Cash,现金比率,小数,货币资金 / 总资产
+利润表,FS_Comins-B002000000 / FS_Combas-A001000000,ROA,总资产收益率,小数,净利润 / 总资产
+利润表,FS_Comins-B002000000 / FS_Combas-A003000000,ROE,净资产收益率,小数,净利润 / 所有者权益
+资产负债表,FS_Combas-A002101000 / FS_Combas-A001000000,SLoan,短期银行借款率,小数,短期借款 / 总资产
+资产负债表,FS_Combas-A002201000 / FS_Combas-A001000000,LLoan,长期银行借款率,小数,长期借款 / 总资产
+常用变量,Shrcr1,Top1,第一大股东持股比例,小数,CSMAR 原始值为百分数，除以 100
+常用变量,Shrhfd5,HHI5,前五大股东持股集中度,小数,使用 CSMAR 前五大股东持股集中度字段；若原字段为百分数或合计数，需根据字段说明调整
+资产负债表,FS_Combas-A001000000,Size,公司规模,自然对数,ln(总资产)
+基本信息,LISTINGDATE,Age,上市年限,年,year - 上市年份 + 1
